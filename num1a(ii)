@@ -1,0 +1,41 @@
+package vu.revision;
+
+import java.util.Scanner;
+public class Revision {
+ 
+    public static void main(String[] args) {
+    
+        Scanner input = new Scanner(System.in);
+            int count = 1;
+            int g1 = 0, g2 = 0, g3 = 0, g4 = 0, g5 = 0, g6 = 0, g7 = 0, g8 = 0, g9 = 0;
+            while (count <= 5) {
+                System.out.print("Enter score for student " + count + ": ");
+                int score = input.nextInt();
+                
+                if (score >= 80) g1++;
+                else if (score >= 75) g2++;
+                else if (score >= 66) g3++;
+                else if (score >= 60) g4++;
+                else if (score >= 50) g5++;
+                else if (score >= 45) g6++;
+                else if (score >= 35) g7++;
+                else if (score >= 30) g8++;
+                else g9++;
+                
+                count++;
+            }   System.out.println("\n--- Grade Summary ---");
+            System.out.println("Grade 1 (D1): " + g1);
+            System.out.println("Grade 2 (D2): " + g2);
+            System.out.println("Grade 3 (C3): " + g3);
+            System.out.println("Grade 4 (C4): " + g4);
+            System.out.println("Grade 5 (C5): " + g5);
+            System.out.println("Grade 6 (C6): " + g6);
+            System.out.println("Grade 7 (P7): " + g7);
+            System.out.println("Grade 8 (P8): " + g8);
+            System.out.println("Grade 9 (F): " + g9);
+        }
+    }
+
+       
+    
+

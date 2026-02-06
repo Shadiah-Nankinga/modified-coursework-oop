@@ -1,0 +1,60 @@
+package vu.number1b;
+
+import java.util.Scanner;
+public class Number1b {
+
+    public static void main(String[] args) {
+    
+        // Vehicle details
+        Scanner input = new Scanner(System.in);
+            // Vehicle details
+            System.out.print("Enter Vehicle Registration Number: ");
+            String regNo = input.nextLine();
+            
+            System.out.print("Enter Vehicle Cost: ");
+            double vehicleCost = input.nextDouble();
+            
+            System.out.print("Enter Total Deposits: ");
+            double deposits = input.nextDouble();
+            
+            System.out.print("Enter Expenses Incurred: ");
+            double expenses = input.nextDouble();
+            
+            System.out.print("Enter Balance Left on Vehicle: ");
+            double balance = input.nextDouble();
+            
+            // Bidders
+            double highestBid = 0;
+            int winner = 0;
+            
+            for (int i = 1; i <= 3; i++) {
+                System.out.print("Enter bid amount for bidder " + i + ": ");
+                double bid = input.nextDouble();
+                
+                if (bid > highestBid) {
+                    highestBid = bid;
+                    winner = i;
+                }
+            }
+            
+            // Profit or Loss
+            double totalCost = vehicleCost + expenses;
+            double totalReceived = deposits + highestBid + balance;
+            double profitLoss = totalReceived - totalCost;
+            
+            System.out.println("\n--- Auction Result ---");
+            System.out.println("Vehicle: " + regNo);
+            System.out.println("Winning Bidder: Bidder " + winner);
+            System.out.println("Highest Bid: " + highestBid);
+            
+            if (profitLoss > 0) {
+                System.out.println("Profit Made: " + profitLoss);
+            } else {
+                System.out.println("Loss Incurred: " + profitLoss);
+            }
+        }
+    }
+
+        
+    
+
